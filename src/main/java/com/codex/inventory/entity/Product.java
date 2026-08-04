@@ -12,24 +12,11 @@ import java.util.Objects;
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
-@Entity
-@Table(name = "products")
 public class Product {
-
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int id;
-
-    @Column(nullable = false, length = 150)
+    private long id;
     private String name;
-
-    @Column(nullable = false, length = 150)
     private String category;
-
-    @Column(nullable = false)
     private double price;
-
-    @Column(nullable = false)
     private int qty;
 
     @Override
